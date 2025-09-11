@@ -1,5 +1,9 @@
 # **AI CUP 2024 Power Generation Prediction**
 
+
+[![My Skills](https://skillicons.dev/icons?i=py,vscode)](https://skillicons.dev)
+
+
 This project is developed for **AI CUP 2024 Competition** to predict power generation based on **regional microclimate data**. Below is a detailed explanation of how the model is designed, the preprocessing steps, and how predictions are generated.
 
 ---
